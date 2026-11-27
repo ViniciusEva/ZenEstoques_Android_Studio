@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Top Header Bar with Toggle Button -->
+    <LinearLayout
+        android:id="@+id/llTopBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnToggleMenu"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_rounded_logo"
+            android:backgroundTint="#F0F0F0"
+            android:contentDescription="Menu Toggle"
+            android:padding="10dp"
+            android:src="@drawable/ic_menu_toggle"
+            app:tint="#9D5CFF" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="ZenEstoques"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Ícone de Perfil -->
+        <ImageView
+            android:id="@+id/ivPerfilMenuTop"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_circle_avatar"
+            android:padding="6dp"
+            android:src="@drawable/ic_butterfly" />
+    </LinearLayout>
+
+    <!-- Collapsible Menu Content (Hidden by default) -->
+    <LinearLayout
+        android:id="@+id/llMenuContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="12dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@+id/llTopBar">
+
+        <!-- Linha 1 do Menu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHomeMenu"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:text="Home"
+                android:textAllCaps="false"
+                app:backgroundTint="#9D5CFF"
+                app:cornerRadius="20dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDashboardMenu"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:text="Dashboard"
+                android:textAllCaps="false"
+                app:backgroundTint="#9D5CFF"
+                app:cornerRadius="20dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnProdutosMenu"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Produtos"
+                android:textAllCaps="false"
+                app:backgroundTint="#9D5CFF"
+                app:cornerRadius="20dp" />
+        </LinearLayout>
+
+        <!-- Linha 2 do Menu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVendasMenu"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:text="Vendas"
+                android:textAllCaps="false"
+                app:backgroundTint="#9D5CFF"
+                app:cornerRadius="20dp" />
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:text="Editar"
+                android:textAllCaps="false"
+                app:backgroundTint="#9D5CFF"
+                app:cornerRadius="20dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAjudaMenu"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:text="Ajuda"
+                android:textAllCaps="false"
+                app:backgroundTint="#9D5CFF"
+                app:cornerRadius="20dp" />
+            <ImageView
+                android:id="@+id/ivPerfilMenu"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_circle_avatar"
+                android:padding="6dp"
+                android:src="@drawable/ic_butterfly" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Linha Separadora Roxa -->
+    <View
+        android:id="@+id/separatorLine"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginHorizontal="16dp"
+        android:background="#9D5CFF"
+        app:layout_constraintTop_toBottomOf="@+id/llMenuContent" />
+
+    <!-- Logótipo Z central -->
+    <TextView
+        android:id="@+id/logoIconDash"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_rounded_logo"
+        android:backgroundTint="#9D5CFF"
+        android:gravity="center"
+        android:text="Z"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/separatorLine" />
+
+    <!-- Botões Principais de Ação (CRUD) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logoIconDash"
+        app:layout_constraintVertical_bias="0.4">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIrCadastro"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:text="Cadastro"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:backgroundTint="#9D5CFF"
+            app:cornerRadius="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConsultar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:text="Meus Produtos"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:backgroundTint="#9D5CFF"
+            app:cornerRadius="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRemover"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:text="Remover"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:backgroundTint="#9D5CFF"
+            app:cornerRadius="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEditar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Editar"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:backgroundTint="#9D5CFF"
+            app:cornerRadius="12dp" />
+    </LinearLayout>
+
+    <!-- Detalhe do canto inferior direito -->
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/bg_canto_inferior"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

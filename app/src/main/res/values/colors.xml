@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand colors -->
+    <color name="purple_500">#9D5CFF</color>
+    <color name="purple_700">#803BE0</color>
+    <color name="purple_200">#D0BCFF</color>
+    <color name="purple_50">#F8F4FF</color>
+
+    <!-- Neutral colors - Light Mode -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#757575</color>
+    <color name="bg_light">#FFFFFF</color>
+    <color name="surface_light">#F9F9F9</color>
+    <color name="border_light">#E0E0E0</color>
+
+    <!-- Neutral colors - Dark Mode -->
+    <color name="text_primary_dark">#F0F0F0</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    <color name="bg_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="card_dark">#282430</color>
+
+    <!-- System & Feedback -->
+    <color name="error_red">#B00020</color>
+</resources>
